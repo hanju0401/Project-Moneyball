@@ -1,0 +1,47 @@
+{
+  "mae": 6.642448976930574,
+  "rmse": 8.474957379294457,
+  "residual_std": 8.406355282840638,
+  "mean_prediction_error": -1.1258262676518644,
+  "calibration_80_interval_coverage": 0.8018575851393189,
+  "calibration_80_expected_coverage": 0.8,
+  "train_rows": 2668,
+  "test_rows": 646,
+  "cutoff_date": "2025-11-24",
+  "feature_columns": [
+    "season_avg_points_before_game",
+    "points_last_3",
+    "points_last_5",
+    "points_last_10",
+    "minutes_last_5",
+    "fga_last_5",
+    "fg3a_last_5",
+    "fta_last_5",
+    "is_home",
+    "rest_days",
+    "opponent_defensive_rating",
+    "opponent_pace",
+    "home_away",
+    "opponent_team"
+  ],
+  "numeric_features": [
+    "season_avg_points_before_game",
+    "points_last_3",
+    "points_last_5",
+    "points_last_10",
+    "minutes_last_5",
+    "fga_last_5",
+    "fg3a_last_5",
+    "fta_last_5",
+    "is_home",
+    "rest_days",
+    "opponent_defensive_rating",
+    "opponent_pace"
+  ],
+  "categorical_features": [
+    "home_away",
+    "opponent_team"
+  ],
+  "target_column": "PTS",
+  "trained_at": "2026-05-12T00:47:50.134844+00:00"
+}
